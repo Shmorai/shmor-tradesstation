@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-01",
   "slug": "trades",
   "nav": "All trades",
   "navOrder": 1,
@@ -74,6 +74,10 @@
     {
       "h2": "Not sure which trade you need?",
       "html": "<ul><li><strong>More than one trade involved?</strong> Start with a <a href=\"/builders/\">general builder</a> who can manage the project.</li><li><strong>Adding space?</strong> See <a href=\"/house-extensions/\">extensions</a> and <a href=\"/loft-conversions/\">loft conversions</a>.</li><li><strong>New kitchen or bathroom?</strong> Talk to <a href=\"/kitchen-fitters/\">kitchen fitters</a> or <a href=\"/bathroom-fitters/\">bathroom fitters</a>, who will bring in an electrician or gas engineer where needed.</li><li><strong>Leak or storm damage?</strong> Call a <a href=\"/roofers/\">roofer</a>.</li><li><strong>Finishing touches?</strong> <a href=\"/plasterers/\">Plasterers</a>, <a href=\"/painters-decorators/\">decorators</a> and <a href=\"/carpenters-joiners/\">carpenters</a>.</li></ul>"
+    },
+    {
+      "h2": "Checking a tradesperson before you shortlist",
+      "html": "<p>TrustMark describes itself as the Government Endorsed Quality Scheme for work carried out in or around your home, and says its registered businesses have been vetted against required standards. It offers a directory and a guided search if you are unsure what kind of tradesperson you need, and advises checking that a business is registered for the <strong>specific trade</strong> you want. A free homeowner portal lets you track a project stage by stage.</p><p>Registration is a starting point, not a guarantee. Also ask for written quotes, insurance details, and who will arrange planning or Building Regulations paperwork, and read our <a href=\"/choosing-a-builder/\">guide to choosing a builder</a>. TradesStation is an introduction service and does not employ, vet or guarantee tradespeople.</p>"
     }
   ],
   "related": [
@@ -81,5 +85,15 @@
     "how-it-works"
   ],
   "relatedTitle": "Before you hire",
-  "ctaTitle": "What job do you need doing?"
+  "ctaTitle": "What job do you need doing?",
+  "faqs": [
+    {
+      "q": "What is TrustMark?",
+      "a": "TrustMark describes itself as the Government Endorsed Quality Scheme for work in and around the home, with registered businesses vetted against required standards. Check a business is registered for the specific trade you need."
+    },
+    {
+      "q": "Which trade should I hire first for a renovation?",
+      "a": "It depends on the job. Structural work, such as an extension or loft, usually starts with a builder, with specialist trades following. Read our hiring guide and ask each trader to confirm what permissions the work needs."
+    }
+  ]
 }
