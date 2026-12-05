@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "type": "post",
+  "slug": "blog/missing-building-regulations-completion-certificate",
+  "title": "Missing Building Regs Completion Certificate: Fix It",
+  "description": "No Building Regulations completion certificate for your extension or loft? Learn how to trace it, apply for a regularisation certificate and what to expect.",
+  "h1": "Missing Building Regulations completion certificate: what to do",
+  "eyebrow": "Building Regulations · UK homes",
+  "intro": "A missing completion certificate often comes to light when you sell, remortgage or a buyer's solicitor asks for paperwork. It is common, and it is usually fixable. This guide explains how to check whether a certificate exists, how a regularisation certificate works under the Building Regulations 2010, and what indemnity insurance does and does not cover.",
+  "cardText": "Can't find a completion certificate for past building work? Trace it, or apply to the council for a regularisation certificate.",
+  "keywords": [
+    "missing building regulations completion certificate",
+    "no completion certificate extension",
+    "regularisation certificate",
+    "how to get a regularisation certificate",
+    "building regs certificate selling house",
+    "unauthorised building work uk",
+    "loft conversion no building regs",
+    "retrospective building regulations approval",
+    "building control completion certificate",
+    "indemnity insurance building regulations"
+  ],
+  "sections": [
+    {
+      "h2": "What is a Building Regulations completion certificate?",
+      "html": "<p>When building work needs Building Regulations approval, the building control body (your local authority or an approved private inspector) inspects it and, once it is satisfied, issues a <strong>completion certificate</strong>. It is your proof that the work was checked. Our guide to <a href=\"/blog/building-regulations-extensions-lofts/\">Building Regulations for extensions and lofts</a> explains which jobs need approval.</p><p>A certificate can be missing for several reasons: the builder never notified building control, the final inspection never happened, the previous owner lost the paperwork, or the work was done without approval at all. The first step is to find out which of these applies.</p>"
+    },
+    {
+      "h2": "How to find out whether a certificate exists",
+      "html": "<ul><li><strong>Ask your local council's building control team</strong> to search their records by address. Councils hold records for work they inspected.</li><li><strong>Check your sale or survey paperwork</strong> and ask the previous owner or their solicitor.</li><li><strong>Contact the builder</strong> who did the job; a competent person scheme installer (for windows, boilers or electrics, for example) may be able to confirm a registration.</li><li><strong>Check for an approved inspector</strong>: if a private inspector handled the job, their records may sit with them or the successor body.</li></ul><p>Keep a note of who you asked and when; a buyer's solicitor may ask to see it.</p>"
+    },
+    {
+      "h2": "No certificate? What a regularisation certificate is",
+      "html": "<p>If work was carried out without approval, the owner can apply to the local authority for a <strong>regularisation certificate</strong>. This is set out in regulation 18 of the Building Regulations 2010 and applies to unauthorised work carried out on or after 11 November 1985.</p><p>The application must be in writing, say it is made under this regulation, describe the work and, as far as reasonably practicable, include plans of what was built and of any extra work needed to meet the rules that applied at the time. The council can ask you to take reasonable steps such as <strong>opening up the work for inspection, making tests and taking samples</strong>. It will then tell you whether work is needed, that it cannot tell, or that no work is needed, and may issue the certificate once satisfied. The certificate is evidence of compliance, not conclusive proof.</p>"
+    },
+    {
+      "h2": "What to expect: opening up, fixes and cost",
+      "html": "<p>Expect the inspection to be more intrusive than for a normal job. Work covered by plaster, floor boards or insulation may need exposing so the inspector can see structure, wiring or drainage. If something does not meet the standard, you may have to put it right before a certificate is issued. Fees are set by each council, so ask yours for its charge before you apply, and budget for possible remedial work and making good. We have not quoted prices here because they vary by council and project.</p><p>If your council refuses to issue a certificate, check GOV.UK for the current appeal route.</p>"
+    },
+    {
+      "h2": "Indemnity insurance: what it does and does not do",
+      "html": "<p>When a house is being sold, conveyancers sometimes suggest <strong>indemnity insurance</strong> for older unauthorised work. It is a financial protection for an owner or buyer if the council takes action; it does not make the work compliant or safe. Whether a buyer's lender accepts it is for them and their solicitor to decide, so get advice before relying on it. For electrics or gas work, a safety check by a registered professional is worth doing whatever the paperwork says.</p>"
+    },
+    {
+      "h2": "How to avoid the problem next time",
+      "html": "<ul><li>Ask your builder, in writing, who is responsible for Building Control notification and sign-off before work starts. Put it in the contract (see <a href=\"/blog/builder-contract-what-to-include/\">what to include in a builder contract</a>).</li><li>Compare how quotes treat permissions, as in our guide to <a href=\"/blog/compare-builders-quotes-what-to-check/\">comparing builders' quotes</a>.</li><li>Do not make the final payment until you have the completion certificate or competent person certificates for the work.</li><li>Keep digital copies of every certificate with your property papers.</li></ul><p>More on hiring well is in our <a href=\"/choosing-a-builder/\">guide to choosing a builder</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a completion certificate to sell my house?",
+      "a": "There is no single rule that stops a sale, but buyers' solicitors and lenders commonly ask for completion or compliance certificates for extensions and conversions. GOV.UK notes you may lack the certificates of compliance you need when selling if work had no approval."
+    },
+    {
+      "q": "Can I get a regularisation certificate for work done before 1985?",
+      "a": "Regulation 18 covers unauthorised work carried out on or after 11 November 1985. For older work, ask building control for advice on your situation."
+    },
+    {
+      "q": "Can a private inspector issue a regularisation certificate?",
+      "a": "Under regulation 18 the application is made to the relevant authority, which for most homes is the local council. Ask your council's building control team to confirm how it handles applications."
+    },
+    {
+      "q": "Does a regularisation certificate prove the work is fully compliant?",
+      "a": "It is evidence that the requirements were met, but regulation 18 says it is not conclusive evidence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Building Regulations 2010, regulation 18 (unauthorised building work)",
+      "url": "https://www.legislation.gov.uk/uksi/2010/2214/regulation/18"
+    },
+    {
+      "title": "GOV.UK: Building regulations approval, if you did not get approval",
+      "url": "https://www.gov.uk/building-regulations-approval/if-you-did-not-get-approval"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1634586648651-f1fb9ec10d90",
+    "alt": "Room under renovation with metal support props and building debris",
+    "credit": "Stefan Lehner",
+    "creditUrl": "https://unsplash.com/@st_lehner"
+  },
+  "related": [
+    "blog/building-regulations-extensions-lofts",
+    "blog/compare-builders-quotes-what-to-check"
+  ]
+}
