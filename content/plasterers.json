@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-08",
   "slug": "plasterers",
   "nav": "Plasterers",
   "title": "Find a Local Plasterer | Skimming, Rendering & More",
@@ -54,6 +54,10 @@
     {
       "h2": "What affects the cost?",
       "html": "<p>Prices vary from job to job. The main factors are:</p><ul><li>Area of walls and ceilings</li><li>Whether old plaster needs hacking off</li><li>Ceiling work and access (high ceilings, stairwells)</li><li>Internal plastering or external render</li><li>Making good around sockets, coving and fittings</li></ul><p>Every job is different, so the only reliable way to know the price for your home is to get at least three written, itemised quotes for the same scope of work and compare them like for like.</p>"
+    },
+    {
+      "h2": "What should a plastering quote include?",
+      "html": "<p>A clear written quote makes comparing plasterers much easier. Ask each one to spell out:</p><ul><li><strong>The areas and surfaces</strong>: which walls and ceilings, and whether it is skimming over existing plaster, replastering back to brick or block, or dry lining (see our <a href=\"/blog/skimming-vs-replastering-dry-lining/\">skimming vs replastering vs dry lining</a> guide).</li><li><strong>Preparation</strong>: who removes old plaster or wallpaper, treats surfaces and applies bonding or primer.</li><li><strong>Coats and finish</strong>: how many coats, and what finish you should expect.</li><li><strong>Protection and clean-up</strong>: dust sheets, floor protection and rubbish removal.</li><li><strong>Materials and timing</strong>: who supplies them, start and finish dates, and what happens if the job runs over.</li><li><strong>Payment</strong>: deposit, stage payments and when the balance is due, as covered in the <a href=\"/choosing-a-builder/\">hiring guide</a>.</li></ul><p>Once the plaster is on, you will need to let it dry before decorating, so read <a href=\"/blog/painting-new-plaster/\">painting new plaster</a> before the decorator is booked.</p>"
     }
   ],
   "faqs": [
@@ -68,6 +72,10 @@
     {
       "q": "Do I need a plasterer after rewiring?",
       "a": "Usually some making good is needed after chasing cables into walls. Ask your electrician whether this is included or whether you need a plasterer."
+    },
+    {
+      "q": "Should I get more than one plastering quote?",
+      "a": "For anything bigger than a small patch repair, comparing two or three written quotes is sensible. Make sure each covers the same areas, preparation and finish so you are comparing like with like."
     }
   ],
   "related": [
