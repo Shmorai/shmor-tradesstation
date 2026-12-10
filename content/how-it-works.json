@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-12-10",
   "slug": "how-it-works",
   "nav": "How it works",
   "title": "How TradesStation Works | Free, No-Obligation Quotes",
@@ -64,6 +64,10 @@
     {
       "h2": "What to check after you are introduced",
       "html": "<p>TradesStation does not employ, vet or guarantee tradespeople. Ask for proof of any registration that applies to the trade, such as Gas Safe for gas work, and ask about insurance and how they handle Building Regulations. Get quotes in writing and read the contract; see <a href=\"/blog/builder-contract-what-to-include/\">what to include in a builder contract</a>.</p>"
+    },
+    {
+      "h2": "If something goes wrong after you hire",
+      "html": "<p>TradesStation introduces you to quote services; the contract is between you and the tradesperson you choose. Under the Consumer Rights Act 2015, services must be carried out with reasonable care and skill, and Citizens Advice explains what you can ask for if they are not. Our guide to <a href=\"/blog/problems-with-your-builder/\">problems with your builder</a> walks through the steps, from raising it in writing to small claims. If work needed Building Regulations sign-off, keep the completion certificate: see <a href=\"/blog/missing-building-regulations-completion-certificate/\">what to do if it is missing</a>.</p>"
     }
   ],
   "related": [
@@ -81,6 +85,14 @@
     {
       "q": "Can you recommend a specific builder?",
       "a": "We introduce you to quote services and explain what to check, but we do not endorse or guarantee any individual tradesperson. Always do your own checks before hiring."
+    },
+    {
+      "q": "Does TradesStation check or insure the tradespeople?",
+      "a": "No. We do not vet, endorse or guarantee individual tradespeople. Check registrations, insurance and references yourself before agreeing to work."
+    },
+    {
+      "q": "Where do I report a rogue trader?",
+      "a": "Citizens Advice can help with consumer problems, and Report Fraud takes reports of fraud. See our guide to doorstep roofers and rogue traders for the warning signs."
     }
   ]
 }

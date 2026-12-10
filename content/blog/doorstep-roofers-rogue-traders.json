@@ -42,7 +42,7 @@
     },
     {
       "h2": "Finding a roofer you can trust",
-      "html": "<p>Choose a roofer yourself rather than responding to a knock on the door. Check trade body membership (for example the NFRC or TrustMark) on the organisation’s own website, look for independent reviews, and get a written contract. Our <a href=\"/choosing-a-builder/\">hiring guide</a> covers the checks, and you can <a href=\"/roofers/\">compare local roofers</a> here.</p>"
+      "html": "<p>Choose a roofer yourself rather than responding to a knock on the door. Check trade body membership (for example the NFRC or TrustMark) on the organisation’s own website, look for independent reviews, and get a written contract. Our <a href=\"/choosing-a-builder/\">hiring guide</a> covers the checks, and you can <a href=\"/roofers/\">compare local roofers</a> here. If water is already coming in, see <a href=\"/blog/roof-leak-in-winter-what-to-do/\">what to do about a roof leak in winter</a> first.</p>"
     }
   ],
   "faqs": [
@@ -68,5 +68,8 @@
       "title": "Report Fraud (City of London Police): report fraud and cyber crime",
       "url": "https://www.reportfraud.police.uk/"
     }
+  ],
+  "related": [
+    "blog/roof-leak-in-winter-what-to-do"
   ]
 }
